@@ -1,0 +1,10 @@
+body {
+    background-color: cyan;
+    margin: 0%;
+    padding: 0%;
+}
+img {
+    justify-content: center;
+    margin-top: auto;
+    align-items: center;
+}
